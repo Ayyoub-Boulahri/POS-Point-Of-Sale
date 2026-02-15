@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "firstName": "John",
+    "lastName": "Doe",
+    "gender": 1,
+    "phoneNumber": "1234567890",
+    "email": "john.doe@example.com",
+    "address1": "123 Main St",
+    "address2": "Suite 100",
+    "state": "California",
+    "city": "Los Angeles",
+    "zip": 90001,
+    "country": "USA",
+    "password": "password123"
+  },
+  {
+    "id": 2,
+    "firstName": "Jane",
+    "lastName": "Doe",
+    "gender": 2,
+    "phoneNumber": "0987654321",
+    "email": "jane.doe@example.com",
+    "address1": "456 Main St",
+    "address2": "Apt 201",
+    "state": "New York",
+    "city": "New York City",
+    "zip": 10001,
+    "country": "USA",
+    "password": "password456"
+  },
+  {
+    "id": 3,
+    "firstName": "Ahmed",
+    "lastName": "Ali",
+    "gender": 1,
+    "phoneNumber": "1122334455",
+    "email": "ahmed.ali@example.com",
+    "address1": "789 Main St",
+    "address2": null,
+    "state": "Texas",
+    "city": "Houston",
+    "zip": 77001,
+    "country": "USA",
+    "password": "password789"
+  }
+]

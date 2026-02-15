@@ -1,0 +1,321 @@
+[
+    {
+        "itemKitId": 1,
+        "itemKitNumber": "6111213199147",
+        "name": "PACK 4 CAMERAS 5MP DOME",
+        "kitDiscountType": 0,
+        "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+        "priceOption": 299,
+        "printOption": 0,
+        "kitDiscount": 10.0,
+        "articleList": [
+            {
+                "itemId": 1,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 2,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            },
+            {
+                "itemId": 2,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 8,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            },
+            {
+                "itemId": 2,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 50,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            }
+        ]
+    }, {
+        "itemKitId": 1,
+        "itemKitNumber": "6111213199148",
+        "name": "BOBINE 500M - CABLE RESEAU RJ45 CAT6 FTP",
+        "kitDiscountType": 0,
+        "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+        "priceOption": 299,
+        "printOption": 0,
+        "kitDiscount": 10.0,
+        "articleList": [
+            {
+                "itemId": 1,
+                "itemNumber": "6111213199148",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 10,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            },
+            {
+                "itemId": 2,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 5,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            },
+            {
+                "itemId": 2,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 7,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            }
+        ]
+    }, {
+        "itemKitId": 1,
+        "itemKitNumber": "6111213199147",
+        "name": "BOBINE 305M - CABLE RESEAU RJ45 CAT6 UTP",
+        "kitDiscountType": 0,
+        "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+        "priceOption": 299,
+        "printOption": 0,
+        "kitDiscount": 10.0,
+        "articleList": [
+            {
+                "itemId": 1,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 2,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            },
+            {
+                "itemId": 2,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 11,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            },
+            {
+                "itemId": 2,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 1,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            }
+        ]
+    }, {
+        "itemKitId": 1,
+        "itemKitNumber": "6111213199147",
+        "name": "BOBINE 500M -CABLE KX6 + DC + JACKET W",
+        "kitDiscountType": 0,
+        "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+        "priceOption": 299,
+        "printOption": 0,
+        "kitDiscount": 10.0,
+        "articleList": [
+            {
+                "itemId": 1,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 3,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            },
+            {
+                "itemId": 2,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 30,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            },
+            {
+                "itemId": 2,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 5,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            }
+        ]
+    }, {
+        "itemKitId": 1,
+        "itemKitNumber": "6111213199147",
+        "name": "BOBINE 100M - CABLE RG59 + DC + JACKET",
+        "kitDiscountType": 0,
+        "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+        "priceOption": 299,
+        "printOption": 0,
+        "kitDiscount": 10.0,
+        "articleList": [
+            {
+                "itemId": 1,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 17,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            },
+            {
+                "itemId": 2,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 50,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            },
+            {
+                "itemId": 2,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 50,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            }
+        ]
+    }, {
+        "itemKitId": 1,
+        "itemKitNumber": "6111213199147",
+        "name": "PACK 4 CAMERAS 2MP DOME",
+        "kitDiscountType": 0,
+        "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+        "priceOption": 299,
+        "printOption": 0,
+        "kitDiscount": 10.0,
+        "articleList": [
+            {
+                "itemId": 1,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 50,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            },
+            {
+                "itemId": 2,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 9,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            },
+            {
+                "itemId": 2,
+                "itemNumber": "6111213199147",
+                "name": "Digital Camera",
+                "category": "Electronics",
+                "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+                "costPrice": 200.00,
+                "unitPrice": 299.99,
+                "quantity": 9,
+                "entrepiseName": "Tech Solutions Inc.",
+                "taxesPercent": 10.0,
+                "emplacement": "Marjane",
+                "image": "assets/productsImages/test.jpg"
+            }
+        ]
+    }
+]

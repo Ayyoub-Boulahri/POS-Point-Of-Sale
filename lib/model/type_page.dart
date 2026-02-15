@@ -1,0 +1,4 @@
+enum Typepage {
+  stock,
+  vente,
+}

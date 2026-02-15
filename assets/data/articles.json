@@ -1,0 +1,72 @@
+[
+    {
+        "itemId": 1,
+        "itemNumber": "6111213199147",
+        "name": "Digital Camera",
+        "category": "Electronics",
+        "description": "Capture every detail of your precious moments with this high-resolution digital camera. Featuring advanced optics and intuitive controls, it ensures stunning image quality in any lighting condition. Whether you're a professional photographer or a hobbyist, this camera is your perfect companion for capturing life's unforgettable moments.",
+        "costPrice": 200.00,
+        "unitPrice": 299.99,
+        "quantity": 50,
+        "entrepiseName": "Tech Solutions Inc.",
+        "taxesPercent": 10.0,
+        "emplacement": "Marjane",
+        "image": "assets/productsImages/test.jpg"
+    },
+    {
+        "itemId": 2,
+        "itemNumber": "5901234123457",
+        "name": "Wireless Headphones",
+        "category": "Electronics",
+        "description": "Immerse yourself in your favorite music with these premium wireless headphones. Designed for comfort and convenience, they deliver crystal-clear sound and hassle-free connectivity. Whether you're at home, in the office, or on the go, these headphones provide an unparalleled listening experience.",
+        "costPrice": 50.00,
+        "unitPrice": 79.99,
+        "quantity": 100,
+        "entrepiseName": "Audio Emporium",
+        "taxesPercent": 8.5,
+        "emplacement": "Marjane",
+        "image": "assets/productsImages/test.jpg"
+    },
+    {
+        "itemId": 3,
+        "itemNumber": "6920075775402",
+        "name": "Leather Wallet",
+        "category": "Fashion",
+        "description": "Add a touch of elegance to your everyday style with this sleek leather wallet. Crafted from premium materials, it offers ample space for your cards, cash, and ID. Whether you're running errands or heading to a business meeting, this wallet is both functional and stylish, making it the perfect accessory for any occasion.",
+        "costPrice": 20.00,
+        "unitPrice": 39.99,
+        "quantity": 75,
+        "entrepiseName": "Tech Solutions Inc.",
+        "taxesPercent": 7.0,
+        "emplacement": "Marjane",
+        "image": "assets/productsImages/camera.webp"
+    },
+    {
+        "itemId": 4,
+        "itemNumber": "006791827364",
+        "name": "Stainless Steel Water Bottle",
+        "category": "Kitchen",
+        "description": "Stay hydrated on the go with this durable stainless steel water bottle. Designed to keep your drinks cold or hot for hours, it's perfect for workouts, hikes, or daily commutes. With its sleek design and leak-proof cap, this water bottle is a must-have accessory for an active lifestyle.",
+        "costPrice": 15.00,
+        "unitPrice": 24.99,
+        "quantity": 120,
+        "entrepiseName": "Eco Products Ltd.",
+        "taxesPercent": 6.5,
+        "emplacement": "Marjane",
+        "image": "assets/productsImages/camera.webp"
+    },
+    {
+        "itemId": 5,
+        "itemNumber": "6111251172744",
+        "name": "Yoga Mat",
+        "category": "Fitness",
+        "description": "Enhance your yoga practice with this premium yoga mat. Made from eco-friendly materials, it provides excellent cushioning and support for your joints. Whether you're a beginner or an experienced yogi, this mat offers stability and comfort for all types of poses and exercises.",
+        "costPrice": 30.00,
+        "unitPrice": 49.99,
+        "quantity": 80,
+        "entrepiseName": "Fitness Gear Co.",
+        "taxesPercent": 9.0,
+        "emplacement": "Marjane",
+        "image": "assets/productsImages/test.jpg"
+    }
+]
